@@ -19,7 +19,7 @@ export default function Hero() {
 
       <div className="relative mx-auto max-w-4xl px-6 pb-28 pt-20 text-center">
         <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/20 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-blue-200">
-          Now in public beta
+          Now available
         </span>
         <h1 className="mb-6 text-5xl font-extrabold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
           Build faster.<br />Ship smarter.
