@@ -5,6 +5,7 @@ export default function Hero() {
       <nav className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
         <span className="text-xl font-bold tracking-tight">Acme</span>
         <div className="hidden gap-8 text-sm font-medium text-blue-100 sm:flex">
+          <a href="#" className="hover:text-white transition-colors">Home</a>
           <a href="#features" className="hover:text-white transition-colors">Features</a>
           <a href="#contact" className="hover:text-white transition-colors">Contact</a>
         </div>
