@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-700 to-brand-500 text-white">
@@ -40,6 +42,17 @@ export default function Hero() {
           >
             See how it works
           </a>
+        </div>
+
+        <div className="mt-16 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-white/10">
+          <Image
+            src="/screenshot.png"
+            alt="Product screenshot"
+            width={1200}
+            height={675}
+            className="w-full"
+            priority
+          />
         </div>
       </div>
 
